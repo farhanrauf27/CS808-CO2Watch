@@ -1,0 +1,9 @@
+{
+  "raw_rows": 2284,
+  "calendar_rows": 2284,
+  "inserted_weeks": 0,
+  "missing_co2": 59,
+  "unknown_target": 82,
+  "purged_known_target": 2,
+  "prepared_rows": 2200
+}

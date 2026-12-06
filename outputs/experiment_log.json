@@ -1,0 +1,90 @@
+{
+  "timestamp": "2026-12-05T19:52:52.439000+00:00",
+  "raw_sha256": "2737f74222cf1fb702d41058927d2b8d2a34778d519bfa6b1dea2f1b47c234f4",
+  "splits": {
+    "test": {
+      "n": 521,
+      "start": "1992-01-04",
+      "end": "2001-12-22",
+      "last_target": "2001-12-29"
+    },
+    "train": {
+      "n": 1270,
+      "start": "1958-03-29",
+      "end": "1983-12-24",
+      "last_target": "1983-12-31"
+    },
+    "validation": {
+      "n": 409,
+      "start": "1984-01-07",
+      "end": "1991-12-21",
+      "last_target": "1991-12-28"
+    }
+  },
+  "models": {
+    "baseline": {
+      "parameters": {
+        "constant": null,
+        "random_state": null,
+        "strategy": "prior"
+      },
+      "threshold": 0.5,
+      "validation": {
+        "accuracy": 0.530562347188264,
+        "balanced_accuracy": 0.5,
+        "precision": 0.530562347188264,
+        "recall": 1.0,
+        "f1": 0.6932907348242812,
+        "auc": 0.5
+      },
+      "test": {
+        "accuracy": 0.5143953934740882,
+        "balanced_accuracy": 0.5,
+        "precision": 0.5143953934740882,
+        "recall": 1.0,
+        "f1": 0.679340937896071,
+        "auc": 0.5
+      }
+    },
+    "forest": {
+      "parameters": {
+        "bootstrap": true,
+        "ccp_alpha": 0.0,
+        "class_weight": null,
+        "criterion": "gini",
+        "max_depth": 6,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 8,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 200,
+        "n_jobs": 1,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "threshold": 0.29999999999999993,
+      "validation": {
+        "accuracy": 0.6968215158924206,
+        "balanced_accuracy": 0.6815836213517665,
+        "precision": 0.6495176848874598,
+        "recall": 0.9308755760368663,
+        "f1": 0.7651515151515151,
+        "auc": 0.7251944124423962
+      },
+      "test": {
+        "accuracy": 0.6928982725527831,
+        "balanced_accuracy": 0.685453660551,
+        "precision": 0.635678391959799,
+        "recall": 0.9440298507462687,
+        "f1": 0.7597597597597597,
+        "auc": 0.7288434310660137
+      }
+    }
+  }
+}
