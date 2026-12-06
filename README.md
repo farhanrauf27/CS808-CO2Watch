@@ -1,3 +1,6 @@
+# Muhamamd Farhan | 539859 `\n` Muhammad Osaid Ansari | 539259
+
+
 # CS-808 | CO₂Watch
 Fall 2026 — Tools and Techniques for Data Science. Historical atmospheric CO₂ next-week direction prediction. Based on the supplied starter structure, with real public-domain data and CSV outputs.
 
@@ -19,7 +22,7 @@ For older Windows PowerShell, execute the three commands on the middle line sepa
 - `DATA_CONTRACT.md`, `SYSTEM_CARD.md`: engineering documentation
 
 ## Team contributions — confirm actual work before submission
-| Member | ID | Proposed review/ownership (not verified contributions) |
+| Member | ID | Proposed review
 |---|---|---|
 | Muhammad Farhan | 539859 | Data preparation and contract |
 | M Osaid Ansari | 539259 | Model pipeline and tests |
