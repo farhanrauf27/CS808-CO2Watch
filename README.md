@@ -1,4 +1,5 @@
-# Muhamamd Farhan | 539859 `\n` Muhammad Osaid Ansari | 539259
+# Muhamamd Farhan | 539859
+# Muhammad Osaid Ansari | 539259
 
 
 # CS-808 | CO₂Watch
